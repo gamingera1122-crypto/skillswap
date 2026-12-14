@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillSwap – Teach One Hour. Learn One Hour.</title>
+<meta name="description" content="Peer-to-peer skill exchange where students trade teaching time instead of money.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#home" aria-label="SkillSwap home"><span class="logo">⇄</span><span>SkillSwap</span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#home" data-v="home"><i>⌂</i><span>Home</span></a>
+      <a href="#market" data-v="market"><i>◎</i><span>Marketplace</span></a>
+      <a href="#wallet" data-v="wallet"><i>◈</i><span>Wallet</span></a>
+      <a href="#sessions" data-v="sessions"><i>▦</i><span>My Sessions</span></a>
+      <a href="#mentor" data-v="mentor"><i>✎</i><span>Mentor Desk</span></a>
+    </nav>
+    <button class="ghost reset" id="resetBtn">Reset demo</button>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="who">
+        <label for="member">Viewing as</label>
+        <select id="member"></select>
+      </div>
+      <div class="chip" id="topBal" aria-live="polite"></div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="modal" class="modal" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
